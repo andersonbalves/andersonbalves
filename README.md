@@ -1,49 +1,34 @@
 # Anderson Baratella Alves
 
-![Coffee Powered](https://img.shields.io/badge/☕-Coffee&nbsp;Powered-555555?style=flat-square&logoColor=white&labelColor=blue)
+![Coffee Powered](https://img.shields.io/badge/☕-Coffee_Powered-181717?style=flat-square&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
 
-![Java](https://img.shields.io/badge/Java-555555?style=flat-square&logo=openjdk&logoColor=white&labelColor=blue)
-![Spring](https://img.shields.io/badge/Spring-555555?style=flat-square&logo=spring&logoColor=white&labelColor=blue)
-![Python](https://img.shields.io/badge/Python-555555?style=flat-square&logo=python&logoColor=white&labelColor=blue)
-![Typescript](https://img.shields.io/badge/Typescript-555555?style=flat-square&logo=typescript&logoColor=white&labelColor=blue)
-![Javascript](https://img.shields.io/badge/Javascript-555555?style=flat-square&logo=javascript&logoColor=white&labelColor=blue)
-
-> How do you prove that you exist...? Maybe we don't exist.
->
-> ORNITIER, Vivi. **Final Fantasy IX**
+> You are not your idea, and if you identify too closely with your ideas, you will take offense when they are challenged.
 
 ---
 
-## > type ./About.java
+## > cargo run --release
 
-```java
-public class About {
+```rust
+fn main() {
+    let baratella = SoftwareEngineer::new("Anderson Baratella Alves")
+        .aka("baratella")
+        .since(1988)
+        .from("Brasil")
+        .coding_in(&["Java", "Python", "TypeScript", "Rust"]) // Fluent in Portuguese, Sarcasm, and a bit of English.
+        .tools(&["REST", "Kafka", "yada", "yada", "yada"])
+        .hobbies(&["Cooking", "Games", "Movies", "Animes", "Music", "Neuropsicology"]) // Pretending to be a chef, defeating final bosses.
+        .fueled_by(Caffeine::SpecialtyCoffee) // Not a habit, it's a lifestyle.
+        .build();
 
-  public static void main(String[] args) {
-    var baratella = SoftwareEngineer.builder()
-            .name("Anderson Baratella Alves")
-            .nickname("baratella")
-            .birthDate(LocalDate.of(1988, 9, 27))
-            .email("baratella.anderson@gmail.com")
-            .country("Brasil") // Yes, it's with an 'S', not a 'Z'.
-            .code(List.of("Java", "Python", "TypeScript", "JavaScript", "HTML", "CSS")) // Fluent in human languages: Portuguese and Sarcasm. A little of English.
-            .tools(List.of("Spring", "Kafka", "REST", "Angular"))
-            .hobbies(List.of("Cook", "Games", "Movies", "Animes", "TV Series")) // Beyond coding: pretending to be a chef, defeating final bosses, binge-watching series.
-            .addictions(List.of("Coffee")) // Caffeine is not a habit, it's a lifestyle.
-            .sports(List.of("Soccer", "Basketball")) // Watching sports? Absolutely. Playing them? That's a hard "nope." ¯\_(ツ)_/¯
-            .soccerTeam("São Paulo FC")
-            .nbaTeam("LA Lakers") // Once a Kobe fan, always a Lakers fan.
-            .build();
-    System.out.println(baratella);
-  }
-
+    baratella.drink_coffee().expect("Out of coffee!");
+    println!("{:#?}", baratella);
 }
 ```
 
 ---
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=andersonbalves&layout=compact&theme=radical)
-
 > So long and thanks for all the fish!
->
-> ADAMS, Douglas. **The Hitchhiker's Guide to the Galaxy**
